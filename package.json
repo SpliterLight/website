@@ -1,0 +1,1 @@
+{"name":"spliterlight-website","private":true,"version":"1.0.0","type":"module","scripts":{"test":"node --test","build":"node build.mjs"},"dependencies":{"@fontsource-variable/manrope":"6.0.0","@fontsource/ibm-plex-mono":"6.0.0"}}
